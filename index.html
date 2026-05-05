@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <h1>Temporizador</h1>
+    <label for="dias">Dias</label>
+    <input id="dias" type="number" min="0" max="364" value="0" />
+    <label for="horas">Horas</label>
+    <input id="horas" type="number" min="0" max="23" value="0" />
+    <label for="minutos">Minutos</label>
+    <input id="minutos" type="number" min="0" max="59" value="0" />
+    <label for="segundos">Segundos</label>
+    <input id="segundos" type="number" min="0" max="59" value="5" />
+    <button id="empezar">Empezar</button>
+
+    <div id="temporizador" class="text-xxl">
+      <span id="d">00</span>
+      <span>:</span>
+      <span id="h">00</span>
+      <span>:</span>
+      <span id="m">00</span>
+      <span>:</span>
+      <span id="s">00</span>
+    </div>
+  </body>
+</html>

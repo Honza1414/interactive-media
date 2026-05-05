@@ -1,0 +1,26 @@
+body {
+  font-family: monospace;
+}
+
+input,
+button {
+  padding: 10px;
+}
+.temporizador {
+  display: flex;
+  flex-direction: row;
+}
+.temporizador > div {
+  display: flex;
+  flex-direction: column;
+}
+.temporizador > div > div:last-child {
+  font-size: large;
+}
+.text-xxl {
+  font-size: 100px;
+}
+
+.red {
+  background-color: red;
+}
