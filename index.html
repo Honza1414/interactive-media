@@ -1,32 +1,50 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.9.1/tsparticles.confetti.bundle.min.js"></script>
     <script src="index.js" defer></script>
   </head>
   <body>
-    <h1>Temporizador</h1>
-    <label for="dias">Dias</label>
-    <input id="dias" type="number" min="0" max="364" value="0" />
-    <label for="horas">Horas</label>
-    <input id="horas" type="number" min="0" max="23" value="0" />
-    <label for="minutos">Minutos</label>
-    <input id="minutos" type="number" min="0" max="59" value="0" />
-    <label for="segundos">Segundos</label>
-    <input id="segundos" type="number" min="0" max="59" value="5" />
-    <button id="empezar">Empezar</button>
+    <header>
+    <button id="muteBtn"><img src="static/volume-xmark-solid-full.svg" id="muteIcon" alt="mute" /></button>
+    <audio id="audioParty" autoplay loop muted>
+      <source src="static/Party_feat_Usher_Gucci_Mane_KLICKAUD.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <audio id="audioDontForget" autoplay loop muted>
+      <source src="static/Dont_Forgetem_Remix_featuring_Kanye_West_KLICKAUD.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    </header>
+    <main>
+    <h1>Tiempo hasta mis cumpleaños!!</h1>
 
-    <div id="temporizador" class="text-xxl">
-      <span id="d">00</span>
-      <span>:</span>
-      <span id="h">00</span>
-      <span>:</span>
-      <span id="m">00</span>
-      <span>:</span>
-      <span id="s">00</span>
+    <div class="temporizador text-xxl">
+      <div class="unidad">
+        <span id="d">00</span>
+        <span class="etiqueta">días</span>
+      </div>
+      <span class="separador">:</span>
+      <div class="unidad">
+        <span id="h">00</span>
+        <span class="etiqueta">horas</span>
+      </div>
+      <span class="separador">:</span>
+      <div class="unidad">
+        <span id="m">00</span>
+        <span class="etiqueta">minutos</span>
+      </div>
+      <span class="separador">:</span>
+      <div class="unidad">
+        <span id="s">00</span>
+        <span class="etiqueta">segundos</span>
+      </div>
     </div>
+    </main>
+    <footer></footer>
   </body>
 </html>

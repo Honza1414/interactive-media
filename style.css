@@ -1,26 +1,51 @@
-body {
+main {
   font-family: monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
 }
 
 input,
 button {
   padding: 10px;
 }
+
 .temporizador {
   display: flex;
-  flex-direction: row;
+  align-items: row;
+  gap: 10px;
 }
-.temporizador > div {
+
+.unidad {
   display: flex;
   flex-direction: column;
+  align-items: center;
 }
-.temporizador > div > div:last-child {
-  font-size: large;
+
+.etiqueta {
+  font-size: 20px;
 }
+
+
 .text-xxl {
   font-size: 100px;
 }
 
-.red {
-  background-color: red;
+
+#muteBtn {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+#muteIcon {
+  width: 40px;
+  height: 40px;
 }
